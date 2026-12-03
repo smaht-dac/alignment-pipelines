@@ -1,7 +1,7 @@
 #######################################################################
 #     Basic image
 #######################################################################
-FROM public.ecr.aws/smaht-dac/base-ubuntu2204-py39:0.0.1
+FROM public.ecr.aws/smaht-dac/base-ubuntu2204-py312:0.0.1
 
 LABEL maintainers="Alexander Veit (alexander_veit@hms.harvard.edu)"
 
@@ -12,9 +12,9 @@ LABEL maintainers="Alexander Veit (alexander_veit@hms.harvard.edu)"
 RUN apt-get update -y && apt-get install -y \
     locales \
     tabix=1.13+ds-2build1 \
-    libncurses-dev=6.3-2ubuntu0.1 \
-    libbz2-dev=1.0.8-5build1 \
-    liblzma-dev=5.2.5-2ubuntu1 \
+    libncurses-dev=6.3-2ubuntu0.3 \
+    libbz2-dev=1.0.8-5ubuntu0.1 \
+    liblzma-dev=5.2.5-2ubuntu1.2 \
     --no-install-recommends \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
